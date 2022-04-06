@@ -1,6 +1,6 @@
-* [Modules](https://github.com/RHGmweber/DocsTest/wiki/Sprout-Stack/_edit#modules)
-* [Execution Groups](https://github.com/RHGmweber/DocsTest/wiki/Sprout-Stack/_edit#execution-groups)
-* [Parameter Palette](https://github.com/RHGmweber/DocsTest/wiki/Sprout-Stack/_edit#parameter-palette)
+* [Modules](https://github.com/RHGmweber/DocsTest/wiki/Sprout-Stack#modules)
+* [Execution Groups](https://github.com/RHGmweber/DocsTest/wiki/Sprout-Stack#execution-groups)
+* [Parameter Palette](https://github.com/RHGmweber/DocsTest/wiki/Sprout-Stack#parameter-palette)
 
 
 
