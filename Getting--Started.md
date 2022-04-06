@@ -1,3 +1,3 @@
 # Quick Start
-# Create A Sprout in Editor
-# Create A Sprout in Level
+## Create A Sprout in Editor
+## Create A Sprout in Level
