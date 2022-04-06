@@ -1,4 +1,4 @@
-* Stem Node
-* Branch Node
-* Split Node
-* Leaf Node
+# Stem Node
+# Branch Node
+# Split Node
+# Leaf Node
