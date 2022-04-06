@@ -1,4 +1,4 @@
 # Quick Start
-[Getting Started Video](https://www.youtube.com/watch?v=X9Pow2Owr6I)
+[<img width="697" alt="TestThumbnail" src="https://user-images.githubusercontent.com/52838585/161896611-80ddcca6-1d0f-4456-a0ba-9516337de9aa.png">](https://www.youtube.com/watch?v=X9Pow2Owr6I)
 ## Create A Sprout in Editor
 ## Create A Sprout in Level
