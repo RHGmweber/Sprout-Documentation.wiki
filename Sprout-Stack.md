@@ -7,6 +7,6 @@ This is how you make Sprouts cool. Link simulation data between modules for inte
 # Modules
 Modules run an Execute function that can change the simulation members (Turtles and Nodes) or  write to Output Variables that can be used elsewhere in the stack
 # Execution Stages
-Execution stages are basically groups of modules. Any output variables that are written too in a stage are available within the same stage. There are a few stages. These are detailed elsewhere.
+Execution stages are basically groups of modules. Any output variables that are written to in a stage are available within the same stage. There are a few stages. These are detailed elsewhere.
 # Parameter Palette
 The parameters listed here are a standard set of variables that can be used and set by dragging and dropping them into the stack. You can add custom variables by clicking the pluses. You can access parent parameters by alt dragging. The categories are :
