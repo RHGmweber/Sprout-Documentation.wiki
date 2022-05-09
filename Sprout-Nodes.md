@@ -1,4 +1,5 @@
 # Stem Node
 # Branch Node
-# Split Node
 # Leaf Node
+# Split Node
+# Custom Node
