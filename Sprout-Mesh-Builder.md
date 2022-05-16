@@ -18,5 +18,10 @@ This Editor has its own EditMode, but if you want to edit Sprout's in the scene,
 
 ## Viewport
 ## Toolbar
+###
+ModeToggle
+### Tools
+Needs its own page
+
 ## SceneOutlienr
 ## DetailsPanel
