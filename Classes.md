@@ -5,7 +5,7 @@ Actor representing Sprout in World. Holds all generated components. Uses a refer
 
 Contains most functionality for generating a Sprout
 # USproutNode
-Used in SproutGraph to hold SproutStack info (modules and inputs) as well as generated data (FBranchNode, FTurtle, FLeafNode)
+Holds SproutStack info (modules and inputs) as well as generated data (FBranchNode, FTurtle, FLeafNode). The SproutGraph creates UEdGraphNodes to edit these.
 There are a few types
 # USproutSplineComponent
 Used to represent and edit an FBranchNode
