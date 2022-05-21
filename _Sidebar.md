@@ -2,4 +2,4 @@
 
 [**Getting Started**](https://github.com/RHGmweber/DocsTest/wiki/Getting--Started)
 
-[**Sprout Nodes**](https://github.com/RHGmweber/DocsTest/wiki/Sprout-Nodes)
+[**Sprout Graph**](https://github.com/RHGmweber/DocsTest/wiki/Sprout-Graph)
