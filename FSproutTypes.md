@@ -5,7 +5,7 @@ FSplineCurves - represent the branch as it is being walked. Filled after each it
 
 TArray\<FMeshNode\> - All meshes spawned for this branch. Filled by UMeshNodeSpawner.
 # FTurtle
-Turtles are used to simulate the branch. They are created in Branch Spawn and "walked" in Branch Update. 
+Turtles are used to simulate branch growth. They are created in Branch Spawn and are "walked" in Branch Update. Every simulation iteration, their current info is stored in a FBranchNode
 # FLeafNode
 Spawned during Leaf Spawn. Holds Transform info about leaves and any other info provided by user (ie. Color, Health, etc)
 # FMeshNode
