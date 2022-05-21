@@ -1,5 +1,3 @@
-# Mesh Builder
-
 This module allows you to create leaf card meshes to use while building your Sprouts by editing a SproutMeshBuilderAsset.
 
 You can render out Leaf Textures or use existing Texture Atlases.
