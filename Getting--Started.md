@@ -16,7 +16,8 @@ You can :
 * Activate and deactivate this node using the **Activation Checkbox**. 
 * Lock the results of the simulation for a given node using the **Lock Menu**. 
 * Toggle the visibility of all generated elements for a node using the **Visibility Icon**. 
-The node can be renamed by triple clicking the name on the node *(we are aware that this should be a double click)*.
+
+The node can be **renamed** by triple clicking the name on the node *(we are aware that this should be a double click)*.
 
 ## Adding SproutNodes 
 You can add branches and leaves to your Sprout by adding new nodes. Right click the graph background or drag off of an existing pin to bring up the node menu.
