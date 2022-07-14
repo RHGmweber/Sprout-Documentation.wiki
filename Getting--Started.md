@@ -1,7 +1,7 @@
 # Quick Start
 [<img width="697" alt="TestThumbnail" src="https://user-images.githubusercontent.com/52838585/161897566-f7cd37d6-fa29-4233-a95e-0f142d9704a0.png">](https://www.youtube.com/watch?v=X9Pow2Owr6I)
 
-## Create A Sprout in Editor
+# Create A Sprout in Editor
 To open the SproutEditor you can click the Sprout button on the main toolbar. This will create a new Sprout or Open an existing asset if one is selected in the content browser.
 
 # Using the Sprout Graph
@@ -17,12 +17,15 @@ You can :
 * Toggle the visibility of all generated elements for a node using the **Visibility Icon**. 
 The node can be renamed by triple clicking the name on the node *(we are aware that this should be a double click)*.
 
+## Adding SproutNodes 
 You can add branches and leaves to your Sprout by adding new nodes. Right click the graph background or drag off of an existing pin to bring up the node menu.
 
 <img width="803" alt="GraphNodePalette" src="https://user-images.githubusercontent.com/52838585/179019965-be69e472-5851-4581-88c0-e049ecdf5023.png">
 
 Drag off of a pin on the StemNode to add a child Branches to the stem. You can adjust the new BranchSproutNode's properties the same as the StemNode.
+
 // Gif
+
 SproutNode's can have multiple children. You can more child nodes using the same output pin as before.
 
 In the GraphNode menu, there are some PresetNodes you can use to quickly build up your Sprout. Add the preset SNP_SmallBranches. 
