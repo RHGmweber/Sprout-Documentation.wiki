@@ -5,7 +5,7 @@
 To open the SproutEditor you can click the Sprout button on the main toolbar. This will create a new Sprout or Open an existing asset if one is selected in the content browser.
 
 # Using the Sprout Graph
-Every Sprout starts with a single stem node. Selecting this node lets you change its Modules in the SproutStack.
+This is where you will build your Sprout Asset using SproutNodes. Every Sprout starts with a single stem node. Selecting this node lets you change its Modules in the SproutStack.
 
 Notice the icons in the top of the graph node. 
 
