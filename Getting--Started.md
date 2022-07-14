@@ -12,7 +12,7 @@ Notice the icons in the top of the graph node.
 
 <img width="328" alt="NodeIconBox" src="https://user-images.githubusercontent.com/52838585/179018629-5f75f9fd-ecfa-42be-82e6-16e2382dac24.png">
 
-You can : 
+Use these buttons to : 
 * Activate and deactivate this node using the **Activation Checkbox**. 
 * Lock the results of the simulation for a given node using the **Lock Menu**. 
 * Toggle the visibility of all generated elements for a node using the **Visibility Icon**. 
