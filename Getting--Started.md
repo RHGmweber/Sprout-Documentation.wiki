@@ -61,6 +61,7 @@ On the left is a list of all the parameters that can be read and written to by t
 
 ## Execution Stages
 The Stack is separated into a few different Execution Stages. These can be filtered by clicking the corresponding buttons at the top of the stack to keep things from getting too cluttered.
+
 *(NOTE: Forces are calculated during the **Branch Update** stage and are separated only for organization.)*
 
 ## Sprout Modules
