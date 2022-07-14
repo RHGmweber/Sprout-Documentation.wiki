@@ -57,6 +57,9 @@ On the left is a list of all the parameters that can be read and written to by t
 The Stack is separated into a few different Execution Stages. These can be filtered by clicking the corresponding buttons at the top of the stack to keep things from getting too cluttered.
 *(NOTE: Forces are calculated during the **Branch Update** stage and are separated only for organization.)*
 
+## Sprout Modules
+Each execution stage is made up of modules. Some modules are **required**. You can change the class of module being used but you *can't* remove it. *(Notice that the Stem Spawner is a Required Module)*
+
 In these modules you will see all of the parameters you can edit to control the way the Sprout generates. 
 
 Each input may have a number of controls (from right to left):
