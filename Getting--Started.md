@@ -70,7 +70,7 @@ Each input may have a number of controls (from right to left):
 
 <img width="636" alt="InputControls" src="https://user-images.githubusercontent.com/52838585/179048476-2f2965ff-08b8-47ac-b29f-243e94bc3db0.png">
 
-## Create A Sprout in Level
+# Create A Sprout in Level
 Sprouts spawned in level work the exact same way that they do in the standalone editor with the benefit of being able to interact with the world.
 Sprouts can be dragged into the level from the ContentBrowser or placed from the PlaceActor menu
 Sprouts that are not saved as an asset will be saved with the level they are in.
