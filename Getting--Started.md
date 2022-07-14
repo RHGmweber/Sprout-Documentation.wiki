@@ -41,10 +41,12 @@ This is where you will edit, add, remove, and rearrange SproutModules to change 
 
 <img width="1231" alt="SproutStack" src="https://user-images.githubusercontent.com/52838585/179021393-102e1f4c-274d-4335-a7f5-d26f49de2dcb.png">
 
+## Parameter List
 On the left is a list of all the parameters that can be read and written to by this Sprout. You can add your own by clicking the "Plus" button on each header. Adding parameters to the "User" namespace allows you to have parameters exposed in a SproutActor's details panel.
 
 <img width="273" alt="ParameterPalette" src="https://user-images.githubusercontent.com/52838585/179048181-1d074dd5-2a44-4063-9b1d-fba47a962716.png">
 
+##Execution Stages
 The Stack is separated into a few different Execution Stages. These can be filtered by clicking the corresponding buttons at the top of the stack to keep things from getting too cluttered.
 *(NOTE: Forces are calculated during the **Branch Update** stage and are separated only for organization.)*
 
