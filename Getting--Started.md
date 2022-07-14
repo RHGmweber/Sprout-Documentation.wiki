@@ -70,13 +70,12 @@ Each input may have a number of controls (from right to left):
 
 <img width="636" alt="InputControls" src="https://user-images.githubusercontent.com/52838585/179048476-2f2965ff-08b8-47ac-b29f-243e94bc3db0.png">
 
-# Create A Sprout in Level
-Sprouts spawned in level work the exact same way that they do in the standalone editor with the benefit of being able to interact with the world.
-Sprouts can be dragged into the level from the ContentBrowser or placed from the PlaceActor menu
-Sprouts that are not saved as an asset will be saved with the level they are in.
+# Using the Sprout Mesh Builder
 
-To edit your Sprout in level, switch to the EditMode 'SproutEdit'. This mode contains all the tools used to edit the Sprout in the Standalone Editor.
+This is where you will render leaf Textures and create leaf card Meshes. You can open the MeshBuilder by clicking the button in the MainToolbar or by creating a **SproutMeshBuilderAsset** in the ContentBrowser and double clicking it.
 
-To edit the SproutGraph or SproutStack while in level, you can click the SproutButton on the toolbar. This will open an alternate version of the SproutEditor that does not include a viewport.
+<img width="959" alt="SproutMeshBuilder" src="https://user-images.githubusercontent.com/52838585/179060757-ad8e8b66-c25f-4ee0-b238-67197e3573fb.png">
+
+
 
 # Tips And Tricks
