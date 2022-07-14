@@ -19,6 +19,8 @@ The node can be renamed by triple clicking the name on the node *(we are aware t
 
 You can add branches and leaves to your Sprout by adding new nodes. Right click the graph background or drag off of an existing pin to bring up the node menu.
 
+<img width="1119" alt="GraphNodePalette" src="https://user-images.githubusercontent.com/52838585/179019336-c375f779-e725-426c-97af-f3dcf989f9cb.png">
+
 Drag off of a pin on the StemNode to add a child Branches to the stem. You can adjust the new BranchSproutNode's properties the same as the StemNode.
 // Gif
 SproutNode's can have multiple children. You can more child nodes using the same output pin as before.
