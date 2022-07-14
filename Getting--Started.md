@@ -27,15 +27,15 @@ Drag off of a pin on the StemNode to add a child Branches to the stem. You can a
 
 // Gif
 
-SproutNode's can have multiple children. You can more child nodes using the same output pin as before.
+SproutNodes can have multiple children. You can more child nodes using the same output pin as before.
 
-In the GraphNode menu, there are some PresetNodes you can use to quickly build up your Sprout. Add the preset SNP_SmallBranches. 
-
-// Gif
-
-BranchSproutNodes and LeafSproutNodes can be turned into by right clicking and selecting the CreatePreset option.
+In the GraphNode menu, there are some PresetNodes you can use to quickly build up your Sprout. Add the preset **SmallBranches** to spawn them. This node can now be edited like any other SproutNode in your Graph. These changes will not affect the saved preset node. 
 
 // Gif
+
+BranchSproutNodes and LeafSproutNodes can be turned into presets by right clicking a node and selecting the **Create Preset Node** option.
+
+<img width="644" alt="CreatePreset" src="https://user-images.githubusercontent.com/52838585/179051513-38f22afe-7421-494d-b881-c281d2a613d1.png">
 
 You can add leaves by adding a new LeafSproutNode. These nodes work a little differently then BranchSproutNodes. LeafSproutNodes can't be locked (yet) and they don't simulate after being spawned.
 
