@@ -1,4 +1,4 @@
-The Sprout Graph is where you will build up your tree using Sprout Nodes. These nodes hold the information branches and leaves need to spawn, update, and generate their meshes.
+The Sprout Graph is where you will build up your asset using Sprout Nodes. These nodes hold the information branches and leaves need to spawn, update, and generate their meshes.
 
 # Nodes
 Selected Nodes will appear in the SproutStack where their modules can be edited.
