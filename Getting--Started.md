@@ -39,7 +39,7 @@ BranchSproutNodes and LeafSproutNodes can be turned into by right clicking and s
 
 You can add leaves by adding a new LeafSproutNode. These nodes work a little differently then BranchSproutNodes. LeafSproutNodes can't be locked (yet) and they don't simulate after being spawned.
 
-You'll notice there are also some nodes that are listed int the category Other Nodes. These nodes offer advanced behavior that you can read about in the SproutNodes page.
+You'll notice there are also some nodes that are listed int the category Other Nodes. These nodes offer advanced behavior that you can read about in the [Sprout Nodes](https://github.com/RHGmweber/Sprout-Documentation/wiki/Sprout-Graph#nodes).
 
 # Using the Sprout Stack
 
