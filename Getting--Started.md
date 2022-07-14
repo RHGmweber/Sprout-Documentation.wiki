@@ -35,6 +35,10 @@ BranchSproutNodes and LeafSproutNodes can be turned into by right clicking and s
 
 You can add leaves by adding a new LeafSproutNode. These nodes work a little differently then BranchSproutNodes. LeafSproutNodes can't be locked (yet) and they don't simulate after being spawned.
 
+# Using the Sprout Stack
+This is where you will edit, add, remove, and rearrange SproutModules to change the way your Sprout generates.
+
+
 ## Create A Sprout in Level
 Sprouts spawned in level work the exact same way that they do in the standalone editor with the benefit of being able to interact with the world.
 Sprouts can be dragged into the level from the ContentBrowser or placed from the PlaceActor menu
