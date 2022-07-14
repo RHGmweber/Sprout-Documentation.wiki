@@ -10,7 +10,19 @@ Has no inputs, spawns stems and needs no parents.
 Holds spawned branches. Required to have a Branch Spawner, a MeshNodeSpawner, and a MeshGenerator. Has Branches Input. Has Branches Output and Split Branches Output.
 ## Leaf Node
 Holds spawned leaves
-## Split Node
-Used to override generation of Split Branches. Has Split Branch Input and Branches Output, Split Output.
 ## Custom Node
 Holds and generates branches that are saved or custom grown using the SproutSpline context menu.
+
+# Modifier Nodes
+These nodes are used only to change the mesh generation of existing nodes.
+## Stitch Node
+Used to blend the transition between a parent and child branch when the child should "continue" the parent. 
+
+This is useful when spawning from a *Photogrammetry Trunk Mesh** or for **Split Children**
+## Split Node
+Override the mesh generation of a branch that is split. 
+This node will generate a mesh for a **Split Parent** that blends into the correct number of open loops to support a Stitch with any **Split Children**
+## Weld Node
+Used to create a MeshNode and Mesh the help blend a child mesh to a parent mesh.
+
+This node should be connected to the **Child SproutNode**
