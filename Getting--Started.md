@@ -7,6 +7,12 @@ To open the SproutEditor you can click the Sprout button on the main toolbar. Th
 # Using the Sprout Graph
 Every Sprout starts with a single stem node. Selecting this node lets you change its Modules in the SproutStack.
 
+Notice the icons in the top of the graph node. You can : 
+* Activate and deactivate this node using the **Activation Checkbox**. 
+* Lock the results of the simulation for a given node using the **Lock Menu**. 
+* Toggle the visibility of all generated elements for a node using the **Visibility Icon**. 
+The node can be renamed by triple clicking the name on the node *(we are aware that this should be a double click)*.
+
 You can add branches and leaves to your Sprout by adding new nodes. Right click the graph background or drag off of an existing pin to bring up the node menu.
 
 Drag off of a pin on the StemNode to add a child Branches to the stem. You can adjust the new BranchSproutNode's properties the same as the StemNode.
@@ -20,6 +26,8 @@ In the GraphNode menu, there are some PresetNodes you can use to quickly build u
 BranchSproutNodes and LeafSproutNodes can be turned into by right clicking and selecting the CreatePreset option.
 
 // Gif
+
+You can add leaves by adding a new LeafSproutNode. These nodes work a little differently then BranchSproutNodes. LeafSproutNodes can't be locked (yet) and they don't simulate after being spawned.
 
 ## Create A Sprout in Level
 Sprouts spawned in level work the exact same way that they do in the standalone editor with the benefit of being able to interact with the world.
