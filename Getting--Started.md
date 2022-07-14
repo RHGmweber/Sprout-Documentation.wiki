@@ -7,6 +7,7 @@ To open the SproutEditor you can click the Sprout button on the main toolbar. Th
 # Using the Sprout Graph
 This is where you will build your Sprout Asset using SproutNodes. Every Sprout starts with a single stem node. Selecting this node lets you change its Modules in the SproutStack.
 
+## Sprout Graph Nodes
 Notice the icons in the top of the graph node. 
 
 <img width="328" alt="NodeIconBox" src="https://user-images.githubusercontent.com/52838585/179018629-5f75f9fd-ecfa-42be-82e6-16e2382dac24.png">
@@ -37,6 +38,8 @@ BranchSproutNodes and LeafSproutNodes can be turned into by right clicking and s
 // Gif
 
 You can add leaves by adding a new LeafSproutNode. These nodes work a little differently then BranchSproutNodes. LeafSproutNodes can't be locked (yet) and they don't simulate after being spawned.
+
+You'll notice there are also some nodes that are listed int the category Other Nodes. These nodes offer advanced behavior that you can read about in the SproutNodes page.
 
 # Using the Sprout Stack
 
