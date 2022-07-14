@@ -90,7 +90,7 @@ Build complex mesh elements using SproutActors and render them to textures you c
 
 Build simple Leaf Mesh Cards and even more complex Mesh Groups that you can use directly in your Sprouts.
 
-<img width="959" alt="SMB_RenderTextures_annotated" src="https://user-images.githubusercontent.com/52838585/179073240-475249fa-ed74-46eb-b574-200c11a83a15.png">
+<img width="959" alt="SMB_BuildMeshes_annotated" src="https://user-images.githubusercontent.com/52838585/179074244-1913498b-74c3-4d05-885a-e8ffc5983a58.png">
 
 * In 🔴 *red* is the **Scene Outliner** panel. Use this to manage your MeshBuilder asset. You can add new meshes and group copies of existing ones.
 * In 🔵 *blue* are the **Builder Tools**. Use these to create and edit your mesh. You can Add vertices, split edges, add sockets, and more.
