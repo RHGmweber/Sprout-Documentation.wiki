@@ -10,7 +10,8 @@ Sprouts spawned in level work the exact same way that they do in the standalone 
 Sprouts can be dragged into the level from the ContentBrowser or placed from the PlaceActor menu
 Sprouts that are not saved as an asset will be saved with the level they are in.
 
-To edit your Sprout in level, switch to the EditMode 'SproutEdit'. This mode contains all the controls used to edit the Sprout in the Standalone Editor.
-To edit the SproutGraph or SproutStack for your level Sprout, you can click the SproutButton on the toolbar. This will open an alternate version of the SproutEditor that does not include a viewport.
+To edit your Sprout in level, switch to the EditMode 'SproutEdit'. This mode contains all the tools used to edit the Sprout in the Standalone Editor.
+
+To edit the SproutGraph or SproutStack while in level, you can click the SproutButton on the toolbar. This will open an alternate version of the SproutEditor that does not include a viewport.
 
 # Tips And Tricks
