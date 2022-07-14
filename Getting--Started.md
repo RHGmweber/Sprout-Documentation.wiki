@@ -37,7 +37,7 @@ You can add leaves by adding a new LeafSproutNode. These nodes work a little dif
 
 # Using the Sprout Stack
 This is where you will edit, add, remove, and rearrange SproutModules to change the way your Sprout generates.
-<img width="643" alt="SproutStack" src="https://user-images.githubusercontent.com/52838585/179021150-ca084d0f-fa14-4af2-9c8b-cd1a512b8096.png">
+<img width="1231" alt="SproutStack" src="https://user-images.githubusercontent.com/52838585/179021393-102e1f4c-274d-4335-a7f5-d26f49de2dcb.png">
 
 
 ## Create A Sprout in Level
