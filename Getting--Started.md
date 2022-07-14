@@ -7,11 +7,8 @@ To open the SproutEditor you can click the Sprout button on the main toolbar. Th
 
 ## Create A Sprout in Level
 
-Sprouts spawned in level work the exact same way that they do in the standalone editor with the benefit of being able to interact with the world. Sprouts can be dragged into the level from the ContentBrowser or placed from the PlaceActor menu. Sprouts that are not saved as an asset will be saved with the level they are in.
-
-To edit your Sprout in level, switch to the EditMode 'SproutEdit'. This mode contains all the tools used to edit the Sprout in the Standalone Editor.
-
-To edit the SproutGraph or SproutStack while in level, you can click the SproutButton on the toolbar. This will open an alternate version of the SproutEditor that does not include a viewport.
+ Sprouts can be dragged into the level from the ContentBrowser or placed from the PlaceActor menu. Sprouts that are not saved as an asset will be saved with the level they are in.
+Sprouts spawned in level work the exact same way that they do in the standalone editor with the benefit of being able to interact with the world.
 
 # Using the Sprout Graph
 This is where you will build your Sprout Asset using SproutNodes. Every Sprout starts with a single stem node. Selecting this node lets you change its Modules in the SproutStack.
