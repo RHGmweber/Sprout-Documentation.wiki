@@ -53,7 +53,7 @@ On the left is a list of all the parameters that can be read and written to by t
 
 <img width="273" alt="ParameterPalette" src="https://user-images.githubusercontent.com/52838585/179048181-1d074dd5-2a44-4063-9b1d-fba47a962716.png">
 
-##Execution Stages
+## Execution Stages
 The Stack is separated into a few different Execution Stages. These can be filtered by clicking the corresponding buttons at the top of the stack to keep things from getting too cluttered.
 *(NOTE: Forces are calculated during the **Branch Update** stage and are separated only for organization.)*
 
