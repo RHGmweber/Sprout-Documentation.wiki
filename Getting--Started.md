@@ -13,7 +13,7 @@ Sprouts spawned in level work the exact same way that they do in the standalone 
 # Using the Sprout Graph
 This is where you will build your Sprout Asset using SproutNodes. Every Sprout starts with a single stem node. Selecting this node lets you change its Modules in the SproutStack.
 
-You can read more here [here.](https://github.com/RHGmweber/Sprout-Documentation/wiki/Sprout-Graph)
+You can read more [here.](https://github.com/RHGmweber/Sprout-Documentation/wiki/Sprout-Graph)
 ## Sprout Graph Nodes
 Notice the icons in the top of the graph node. 
 
