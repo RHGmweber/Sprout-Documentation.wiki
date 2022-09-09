@@ -1,15 +1,15 @@
 # Classes
-# USproutData
+## USproutData
 Holds all SproutNodes. Holds LOD graphs. Holds User Variables.
-# USproutInputScript
-# ASprout
+## USproutInputScript
+## ASprout
 Actor representing Sprout in World. Holds all generated components. Uses a reference to a SproutData to regenerate. Can Edit variables exposed by SproutData.
 
 Contains most functionality for generating a Sprout
-# USproutNode
+## USproutNode
 Holds SproutStack info (modules and inputs) as well as generated data (FBranchNode, FTurtle, FLeafNode). The SproutGraph allows users to add and edit new SproutNodes.
 There are a few types 
-# USproutSplineComponent
+## USproutSplineComponent
 Used to represent and edit an FBranchNode.
 
 # Interfaces
