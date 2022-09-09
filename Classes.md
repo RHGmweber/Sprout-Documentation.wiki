@@ -1,5 +1,7 @@
+# Classes
 # USproutData
 Holds all SproutNodes. Holds LOD graphs. Holds User Variables.
+# USproutInputScript
 # ASprout
 Actor representing Sprout in World. Holds all generated components. Uses a reference to a SproutData to regenerate. Can Edit variables exposed by SproutData.
 
