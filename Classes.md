@@ -9,3 +9,6 @@ Holds SproutStack info (modules and inputs) as well as generated data (FBranchNo
 There are a few types 
 # USproutSplineComponent
 Used to represent and edit an FBranchNode.
+
+## Interfaces
+# ISproutScriptInputOwner
