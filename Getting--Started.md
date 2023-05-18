@@ -31,11 +31,11 @@ You can add branches and leaves to your Sprout by adding new nodes. Right click 
 
 <img width="803" alt="GraphNodePalette" src="https://user-images.githubusercontent.com/52838585/179019965-be69e472-5851-4581-88c0-e049ecdf5023.png">
 
-Drag off of a pin on the StemNode to add a child Branches to the stem. You can adjust the new BranchSproutNode's properties the same as the StemNode.
+Drag off of a pin on the StemNode to add child Branches to the stem. You can adjust the new BranchSproutNode's properties just like the StemNode.
 
 // Gif
 
-SproutNodes can have multiple children. You can more child nodes using the same output pin as before.
+SproutNodes can have multiple children. You can add more child nodes using the same output pin as before.
 
 In the GraphNode menu, there are some PresetNodes you can use to quickly build up your Sprout. Add the preset **SmallBranches** to spawn them. This node can now be edited like any other SproutNode in your Graph. These changes will not affect the saved preset node. 
 
