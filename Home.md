@@ -12,4 +12,4 @@ Checkout these **Links** for more help:
 
 You can report a bug 🐞 by
 * Opening an issue on this git page 
-* Joining the discord server here [Discord](https://discord.gg/pmScs9nbhG)
+* Joining the discord server [Discord](https://discord.gg/pmScs9nbhG)
