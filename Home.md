@@ -4,7 +4,7 @@
 <img src="https://user-images.githubusercontent.com/52838585/161894760-454fc7f7-e1a1-495a-af2b-a5d8429dbbae.png" width="300">
 </p>
 
-Checkout the Quick Access for useful pages.
+Checkout the **Quick Access** panel for useful pages.
 
 Checkout these links for more help:
 * [Youtube](https://www.youtube.com/@redhousegames6681/videos)
