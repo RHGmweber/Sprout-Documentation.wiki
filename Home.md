@@ -9,3 +9,7 @@ Checkout the **Quick Access** panel for useful pages.
 Checkout these **links **for more help:
 * [Youtube](https://www.youtube.com/@redhousegames6681/videos)
 * [Twitch](https://www.twitch.tv/redhousegames/videos?filter=clips&range=7d)
+
+To report a bug 🐞
+* Open an issue on this git page 
+* Go to the discord server here [Discord]("https://discord.gg/pmScs9nbhG")
