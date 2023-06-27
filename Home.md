@@ -6,7 +6,7 @@
 
 Checkout the **Quick Access** panel for useful pages.
 
-Checkout these **links** for more help:
+Checkout these **Links** for more help:
 * [Youtube](https://www.youtube.com/@redhousegames6681/videos)
 * [Twitch](https://www.twitch.tv/redhousegames/videos?filter=clips&range=7d)
 
