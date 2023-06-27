@@ -10,6 +10,6 @@ Checkout these **Links** for more help:
 * [Youtube](https://www.youtube.com/@redhousegames6681/videos)
 * [Twitch](https://www.twitch.tv/redhousegames/videos?filter=clips&range=7d)
 
-You can report a bug 🐞 by
-* Opening an [Issue](https://github.com/RHGmweber/Sprout-Documentation/issues)
+You can report a bug 🐞 by either:
+* Opening an [Issue](https://github.com/RHGmweber/Sprout-Documentation/issues) on this gitHub
 * Joining the [Discord Server](https://discord.gg/pmScs9nbhG)
