@@ -2,10 +2,10 @@
 [<img width="697" alt="TestThumbnail" src="https://user-images.githubusercontent.com/52838585/161897566-f7cd37d6-fa29-4233-a95e-0f142d9704a0.png">](https://www.youtube.com/watch?v=X9Pow2Owr6I)
 
 # Creating a Sprout
-## Create A Sprout in Editor
+## In Editor
 To open the SproutEditor you can click the Sprout button on the main toolbar. This will create a new Sprout or Open an existing asset if one is selected in the content browser.
 
-## Create A Sprout in Level
+## In Level
 
  Sprouts can be dragged into the level from the ContentBrowser or placed from the PlaceActor menu. Sprouts that are not saved as an asset will be saved with the level they are in.
 Sprouts spawned in level work the exact same way that they do in the standalone editor with the benefit of being able to interact with the world.
