@@ -11,5 +11,5 @@ Checkout these **Links** for more help:
 * [Twitch](https://www.twitch.tv/redhousegames/videos?filter=clips&range=7d)
 
 You can report a bug 🐞 by
-* Open an issue on this git page 
-* Go to the discord server here [Discord](https://discord.gg/pmScs9nbhG)
+* Opening an issue on this git page 
+* Joining the discord server here [Discord](https://discord.gg/pmScs9nbhG)
