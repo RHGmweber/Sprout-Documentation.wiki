@@ -11,5 +11,5 @@ Checkout these **Links** for more help:
 * [Twitch](https://www.twitch.tv/redhousegames/videos?filter=clips&range=7d)
 
 You can report a bug 🐞 by
-* Opening an issue on this git page 
+* Opening an [Issue](https://github.com/RHGmweber/Sprout-Documentation/issues)
 * Joining the [Discord Server](https://discord.gg/pmScs9nbhG)
