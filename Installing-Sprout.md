@@ -1,3 +1,4 @@
+# To Install
 Beta Testers can follow the provided link to download the pre-built version of the plugin.
 
 Once Downloaded, navigate to the project where you'd like to install Sprout and create a folder called **"Plugins"**
@@ -11,3 +12,5 @@ Now, **Paste** the **"SproutPlugin"** Folder into the created **"Plugins"** fold
 <p align="center">
 <img width="350" alt="InstallInstructions_02" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/3a2b2490-bfde-4e16-a7d8-272eafa0a50e">
 </p>
+
+# Setting Up Sprout
