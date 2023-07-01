@@ -1,6 +1,6 @@
 ## Quick Access
 
-[**Installing Sprout**]https://github.com/RHGmweber/DocsTest/wiki/Install-Sprout)
+[**Install Sprout**](https://github.com/RHGmweber/DocsTest/wiki/Install-Sprout)
 
 [**Getting Started**](https://github.com/RHGmweber/DocsTest/wiki/Getting--Started)
 
