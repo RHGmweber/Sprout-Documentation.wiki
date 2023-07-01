@@ -33,4 +33,5 @@ The Sprout Mesh Builder makes use of the Depth Pass to render the _LeafMask_ and
 
 # Megascans Trees
 Sprout is setup to work with the GlobalFoliageActor from the Megascans trees collections, which allow you to override wind and seasonal settings for all foliage in the scene. If you'd like to use these features, you'll need to import them from the Megascans library. 
+
 You can then enable the material parameter bUseGlobalFoliageSettings on any material instanced of the material M_PivotPainterBase in SproutPlugin/Materials/Base/M_PivotPainterBase
