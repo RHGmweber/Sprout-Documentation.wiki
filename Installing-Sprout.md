@@ -27,6 +27,7 @@ The Sprout Mesh Builder makes use of the Depth Pass to render the _LeafMask_ and
 <img width="900" alt="EnableStencilTest" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/e8155a6f-76db-4fcf-9469-b838d334241a">
 </p>
 
-<img width="800" alt = "EnableStencil_Combined" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/6494bf02-94a7-4961-9c92-d793d06b3c88">
-
+<p align="center">
+<img width="700" alt = "EnableStencil_Combined" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/6494bf02-94a7-4961-9c92-d793d06b3c88">
+</p>
 
