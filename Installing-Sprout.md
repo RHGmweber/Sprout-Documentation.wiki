@@ -14,7 +14,7 @@ Now, **Paste** the unzipped **"SproutPlugin"** Folder into the created **"Plugin
 </p>
 Now, when you open your project, Sprout should be installed and activated. You will be prompted to automatically update your UProject File to reflect these changes. 
 
-_Note that If the Engine was open when you pasted the plugin, you will need to restart before the plugin is enabled._
+-_Note that If the Engine was open when you pasted the plugin, you will need to restart before the plugin is enabled._
 
 ***
 
