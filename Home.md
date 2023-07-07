@@ -6,7 +6,6 @@ Checkout the **Quick Access** panel for useful pages.
 
 Checkout these **Links** for more help:
 * Tutorials and Guides : [Youtube](https://www.youtube.com/@redhousegames6681/playlists)
-<p>YouTube <a href="https://www.youtube.com/@redhousegames6681/playlists">freeCodeCamp</a>.</p>
 * Livestreams - [Twitch](https://www.twitch.tv/redhousegames/videos?filter=clips&range=7d)
 
 You can report a bug 🐞 by either:
