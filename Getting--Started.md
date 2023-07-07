@@ -81,6 +81,8 @@ Each input may have a number of controls (from right to left):
 
 # Using the Sprout Mesh Builder
 
+[<img width="697" alt="DemoLinkl_SMB" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/80020fb9-4837-4b45-a4a9-10b3fafedb54">](https://www.youtube.com/watch?v=chI6YiKrsT8&list=PLoSuAR9NLB2jICKdLULJKfKyCdZRC82_k&index=2)
+
 This is where you will render leaf Textures and create leaf card Meshes. You can open the MeshBuilder by clicking the button in the MainToolbar or by creating a **SproutMeshBuilderAsset** in the ContentBrowser and double clicking it.
 
 <img width="959" alt="SproutMeshBuilder" src="https://user-images.githubusercontent.com/52838585/179060757-ad8e8b66-c25f-4ee0-b238-67197e3573fb.png">
