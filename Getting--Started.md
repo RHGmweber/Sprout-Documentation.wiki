@@ -1,5 +1,6 @@
 # Quick Start
-[<img width="697" alt="TestThumbnail" src="https://user-images.githubusercontent.com/52838585/161897566-f7cd37d6-fa29-4233-a95e-0f142d9704a0.png">](https://www.youtube.com/watch?v=X9Pow2Owr6I)
+
+[<img width="697" alt="DemoLink_SDE" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/13604af5-caa2-41ca-9f0c-52e5d7bfa9d6">](https://www.youtube.com/watch?v=FuwKSqmlChc&list=PLoSuAR9NLB2jICKdLULJKfKyCdZRC82_k&index=1&t=3sI)
 
 # Creating a Sprout
 ## In Editor
