@@ -1,8 +1,9 @@
 #  Welcome to the **Sprout Docs** wiki!
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/52838585/161894760-454fc7f7-e1a1-495a-af2b-a5d8429dbbae.png" width="300">
+<img src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/db0e1e26-4740-4d33-807c-ddea530b8605" width="300">
 </p>
+
 
 Checkout the **Quick Access** panel for useful pages.
 
