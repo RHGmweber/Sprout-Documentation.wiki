@@ -1,6 +1,6 @@
 # Quick Start
 
-[<img width="697" alt="DemoLink_SDE" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/13604af5-caa2-41ca-9f0c-52e5d7bfa9d6">](https://www.youtube.com/watch?v=FuwKSqmlChc&list=PLoSuAR9NLB2jICKdLULJKfKyCdZRC82_k&index=1&t=3sI)
+[<img width="697" alt="DemoLink_SDE" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/13604af5-caa2-41ca-9f0c-52e5d7bfa9d6">](https://www.youtube.com/watch?v=04fbFPbPyEw&list=PLoSuAR9NLB2jICKdLULJKfKyCdZRC82_k)
 
 # Creating a Sprout
 ## In Editor
@@ -81,7 +81,7 @@ Each input may have a number of controls (from right to left):
 
 # Using the Sprout Mesh Builder
 
-[<img width="697" alt="DemoLinkl_SMB" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/80020fb9-4837-4b45-a4a9-10b3fafedb54">](https://www.youtube.com/watch?v=chI6YiKrsT8&list=PLoSuAR9NLB2jICKdLULJKfKyCdZRC82_k&index=2)
+[<img width="697" alt="DemoLinkl_SMB" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/80020fb9-4837-4b45-a4a9-10b3fafedb54">](https://www.youtube.com/watch?v=A4CUEIoA7iw&list=PLoSuAR9NLB2jICKdLULJKfKyCdZRC82_k&index=2)
 
 This is where you will render leaf Textures and create leaf card Meshes. You can open the MeshBuilder by clicking the button in the MainToolbar or by creating a **SproutMeshBuilderAsset** in the ContentBrowser and double clicking it.
 
