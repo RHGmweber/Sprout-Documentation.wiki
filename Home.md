@@ -5,7 +5,7 @@
 Checkout the **Quick Access** panel for useful pages.
 
 Checkout these **Links** for more help:
-* Tutorials and Guides : [Youtube](https://www.youtube.com/@redhousegames6681/playlists)
+* Tutorials and Guides : [Youtube](https://www.youtube.com/watch?v=04fbFPbPyEw&list=PLoSuAR9NLB2jICKdLULJKfKyCdZRC82_k)
 * Livestreams - [Twitch](https://www.twitch.tv/redhousegames/videos?filter=clips&range=7d)
 
 You can report a bug 🐞 by either:
