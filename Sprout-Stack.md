@@ -34,4 +34,8 @@ Modules that edit the Mesh spawned during **_Mesh Generation_**.
 #### Leaf Mesh Spawn and Edit
 This works similarly to standard Mesh Spawning with the exception that we do not use _MeshNodes_.
 # Parameter Palette
-The parameters listed here are a standard set of variables that can be used and set by dragging and dropping them into the stack. You can add custom variables by clicking the pluses. You can access parent parameters by alt dragging. The categories are :
+The parameters listed here are a standard set of variables that can be used and set by dragging and dropping them into the stack. 
+* You can add custom variables by clicking the pluses
+* **_Note_**: You can access parent parameters by alt dragging. 
+
+The categories are :
