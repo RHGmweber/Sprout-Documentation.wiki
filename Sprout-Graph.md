@@ -31,3 +31,6 @@ This node should be connected to the **Child SproutNode**
 * **Solo Node** ( _S_ ) - Hide all but the selected node. Using "Solo" again will solo the node's hierarchy. Using "Solo" with nothing selected will clear any soloing.
 * **Invert Selection** ( _Ctrl+I_ ) - Select all of the nodes that aren't currently selected.
 * **Select Heirarchy** ( _H_ ) - Select this node and its parents until the stem node is reached.
+* **Zoom To Selection** (_F_) - Focus the graph on the current select nodes.
+* **Create Comment** (_C_) - Create a comment node. If there are selected nodes, they will be surrounded by the comment.
+* **Arrangement** () - All of the traditional organization commands from the blueprint graph are available in the Sprout Graph.
