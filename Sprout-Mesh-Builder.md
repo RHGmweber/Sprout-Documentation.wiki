@@ -58,7 +58,8 @@ Needs its own page
 Manage the actors in the scene. 
 Some items have associated actions:
 * **MeshBuilder** actors have a button to add new MeshElements.
-* **SproutGroupActors** actors have a button to add new MeshElements.
+* **SproutGroupActors** actors have a button to add new LODGroups.
+* _Linked_ MeshElements can be drag-dropped in the Outliner to change which cluster they belong to. Dragging a **MeshElement** into an empty space in the outliner (or onto the **World** item) will create a new _**GroupActor**_.
 # DetailsPanel
 ### Mesh Builder 
 * Set a backing material on the MeshBuilder.
