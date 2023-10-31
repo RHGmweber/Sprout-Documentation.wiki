@@ -23,9 +23,9 @@ This is useful when spawning from a *Photogrammetry Trunk Mesh** or for **Split 
 Override the mesh generation of a branch that is split. 
 This node will generate a mesh for a **Split Parent** that blends into the correct number of open loops to support a Stitch with any **Split Children**
 ## Weld Node
-Used to create a MeshNode and Mesh the help blend a child mesh to a parent mesh.
+Spawns a MeshNode and to help blend a child branch with its parent.
 
-This node should be connected to the **Child SproutNode**
+This node should be connected to the **Child SproutNode's** _Branches_ pin.
 
 # Commands
 * **Solo Node** ( _S_ ) - Hide all but the selected node. Using "Solo" again will solo the node's hierarchy. Using "Solo" with nothing selected will clear any soloing.
