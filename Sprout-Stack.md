@@ -9,6 +9,21 @@ Modules call an Execute function that can read/write to the simulated Sprout Ele
 
 Modules can also write to **Output Variables** that can be used in later modules of the same _Execution Stage_
 # Execution Stages
-Execution stages are basically groups of modules. Any output variables that are written to in a stage are available within the same stage. There are a few stages. These are detailed elsewhere.
+Execution stages are basically groups of modules. Any output variables that are written to in a stage are available within the same stage. There are a few stages:
+#### Branch Spawn
+Spawn and initialize new _Branch Nodes_.
+#### Branch Update
+Simulate active _Turtles_. The **_BranchGrower_** will Calculate the **Forces** that will be applied and the _Turtle's_ transform will be updated.
+#### Forces
+All of the forces that will affect a branch's simulation. The modules here contribute to the Force Sum on a simulated Turtle. This is calculated by the _BranchGrower_ module. The **Forces** collection is not _exactly_ an execution stage. It is separated for convenience. 
+#### Events
+Process any events that have been sent during the **_Branch Update_** Stage.
+#### Mesh Spawn
+Spawn _MeshNodes_ for each _BranchNode_ in the Sprout. This is performed after Simulation has finished.
+* Note: There are a few exceptions to this, such as with the SpawnFromTrunk BranchSpawner (see [MeshDependency]).
+#### Mesh Generation
+Generates a mesh for each MeshNode spawned during **_Mesh Spawn_**.
+#### Mesh Update
+Modules that edit the Mesh spawned during **_Mesh Generation_**.
 # Parameter Palette
 The parameters listed here are a standard set of variables that can be used and set by dragging and dropping them into the stack. You can add custom variables by clicking the pluses. You can access parent parameters by alt dragging. The categories are :
