@@ -13,7 +13,7 @@ Modules can also write to **Output Variables** that can be used in later modules
 <img width="1024" alt="Stages" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/c3695932-4e12-4231-8b24-e591cd491506">
 
 Execution stages are basically groups of modules that are processed in order. 
-*Note: Any output variables that are written to in a module are only available within the same stage.
+* Note: Any output variables that are written to in a module are only available within the same stage.
 #### Branch Spawn
 Spawn and initialize new _Branch Nodes_.
 #### Branch Update
