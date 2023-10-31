@@ -28,7 +28,7 @@ This editor allows you to create leaf card meshes to use while building your Spr
 * **Cycle Tools** (_Number Keys (not Numpad)_)  - Cycle through the basic SproutMeshBuilder tools. (These can be seen in the _Editing_ section of the **Mode Toolbar**).
 * **Box Select** (_Ctrl+Alt+Drag_) - Box select mesh elements. Some tools (like the _AddSocket_ tool) may block this from working.
 * **Select Shortest Path** (_Alt+Click Edge_) - Select the edges on the shortest path between two edges. Hold _Shift_ to add to the current selection.
-### Scene Management
+#### Scene Management
 * **New Mesh** (_Ctrl+N_)       - Create a new _SproutMeshElement_ on the selected _MeshBuilder_.
 * **Group** (_Ctrl+G_)          - Group the selected _SproutMeshElements_.
 * **Ungroup** (_Ctrl+Shift+G_)  - Ungroup the selected _SproutMeshElements_.
