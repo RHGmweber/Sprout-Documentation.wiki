@@ -1,5 +1,13 @@
 The Sprout Graph is where you will build up your asset using Sprout Nodes. These nodes hold the information branches and leaves need to spawn, update, and generate their meshes.
 
+# Commands
+* **Solo Node** ( _S_ ) - Hide all but the selected node. Using "Solo" again will solo the node's hierarchy. Using "Solo" with nothing selected will clear any soloing.
+* **Invert Selection** ( _Ctrl+I_ ) - Select all of the nodes that aren't currently selected.
+* **Select Heirarchy** ( _H_ ) - Select this node and its parents until the stem node is reached.
+* **Zoom To Selection** (_F_) - Focus the graph on the current select nodes.
+* **Create Comment** (_C_) - Create a comment node. If there are selected nodes, they will be surrounded by the comment.
+* **Arrangement** () - All of the traditional organization commands from the blueprint graph are available in the Sprout Graph.
+
 # Nodes
 Selected Nodes will appear in the SproutStack where their modules can be edited.
 MultiObject Editing is not supported in the SproutStack.
@@ -26,11 +34,3 @@ This node will generate a mesh for a **Split Parent** that blends into the corre
 Spawns a MeshNode and to help blend a child branch with its parent.
 
 This node should be connected to the **Child SproutNode's** _Branches_ pin.
-
-# Commands
-* **Solo Node** ( _S_ ) - Hide all but the selected node. Using "Solo" again will solo the node's hierarchy. Using "Solo" with nothing selected will clear any soloing.
-* **Invert Selection** ( _Ctrl+I_ ) - Select all of the nodes that aren't currently selected.
-* **Select Heirarchy** ( _H_ ) - Select this node and its parents until the stem node is reached.
-* **Zoom To Selection** (_F_) - Focus the graph on the current select nodes.
-* **Create Comment** (_C_) - Create a comment node. If there are selected nodes, they will be surrounded by the comment.
-* **Arrangement** () - All of the traditional organization commands from the blueprint graph are available in the Sprout Graph.
