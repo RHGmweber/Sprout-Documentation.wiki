@@ -11,7 +11,7 @@ Modules can also write to **Output Variables** that can be used in later modules
 # Execution Stages
 Execution stages are basically groups of modules. Any output variables that are written to in a stage are available within the same stage. There are a few stages:
 #### Branch Spawn
-Spawn and initialize new _Branch Nodes_. Branch Spawner Modules will spawn a _Turtle_ for each _Branch_ which will be simulated during the Update stage.
+Spawn and initialize new _Branch Nodes_.
 #### Branch Update
 Simulate active _Turtles_. The **_BranchGrower_** will Calculate the **Forces** that will be applied and the _Turtle's_ transform will be updated.
 #### Forces
