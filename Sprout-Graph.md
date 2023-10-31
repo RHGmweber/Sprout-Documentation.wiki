@@ -26,3 +26,8 @@ This node will generate a mesh for a **Split Parent** that blends into the corre
 Used to create a MeshNode and Mesh the help blend a child mesh to a parent mesh.
 
 This node should be connected to the **Child SproutNode**
+
+# Commands
+* Solo Node ( S ) - Hide all but the selected node. Using "Solo" again will solo the node's hierarchy. Using "Solo" with nothing selected will clear any soloing.
+* Invert Selection ( Ctrl+I ) - Select all of the nodes that aren't currently selected.
+* Select Heirarchy ( H ) - Select this node and its parents until the stem node is reached.
