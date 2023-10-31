@@ -16,18 +16,18 @@ This editor allows you to create leaf card meshes to use while building your Spr
 
 # Commands
 * **Isolate MeshBuilder** (_H_) - Hide all objects in the scene that are not Mesh Builders. Useful for clearing space while editing meshes.
-* **Show Widget** (_Ctrl+W_) - Show/Hide the edit widget.
-* **Draw Through** (_Z_) - Draw _Vertices _and _Edges _through meshes.
-* **Show Normals** (_N_) - Show/Hide mesh Normals.
-* **Show Pivot** (_P_) - Show/Hide the _Pivot _for the Edited Mesh
-* **Snap Pivot** (_Shift+P_) - Snap the _Pivot_ to the current selection.
+* **Show Widget** (_Ctrl+W_)    - Show/Hide the edit widget.
+* **Draw Through** (_Z_)        - Draw _Vertices _and _Edges _through meshes.
+* **Show Normals** (_N_)        - Show/Hide mesh Normals.
+* **Show Pivot** (_P_)          - Show/Hide the _Pivot _for the Edited Mesh
+* **Snap Pivot** (_Shift+P_)    - Snap the _Pivot_ to the current selection.
 * **Select All Elements** (_A_) - Select all Edges, Vertices, Sockets, and UVs for the edited Mesh.
 * **Select All Element of Type** (_Ctrl+A_) - Select all mesh elements of the same type as the current selection. (ie. If a _Socket_ is selected, all Sockets will be selected)
-* **Delete Selected** (_Del_) -  Delete the current selection. This will delete actors or mesh elements.
-* **New Mesh** (_Ctrl+N_) - Create a new _SproutMeshElement_ on the selected _MeshBuilder_.
-* **Group** (_Ctrl+G_) - Group the selected _SproutMeshElements_.
-* **Ungroup** (_Ctrl+Shift+G_) - Ungroup the selected _SproutMeshElements_.
-* (_Number Keys (not Numpad)_) - Cycle through the basic SproutMeshBuilder tools. (These can be seen in the _Editing_ section of the **Mode Toolbar**).
+* **Delete Selected** (_Del_)   -  Delete the current selection. This will delete actors or mesh elements.
+* **New Mesh** (_Ctrl+N_)       - Create a new _SproutMeshElement_ on the selected _MeshBuilder_.
+* **Group** (_Ctrl+G_)          - Group the selected _SproutMeshElements_.
+* **Ungroup** (_Ctrl+Shift+G_)  - Ungroup the selected _SproutMeshElements_.
+* (_Number Keys (not Numpad)_)  - Cycle through the basic SproutMeshBuilder tools. (These can be seen in the _Editing_ section of the **Mode Toolbar**).
 # Viewport
 # Toolbar
 ### Tools
