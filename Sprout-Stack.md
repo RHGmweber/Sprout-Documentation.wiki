@@ -8,7 +8,10 @@ This is how you make Sprouts cool. Link simulation data between modules for inte
 Modules call an Execute function that can read/write to the simulated Sprout Elements. (_see_ [BasicSproutTypes](https://github.com/RHGmweber/Sprout-Documentation/wiki/FSproutTypes)). 
 
 Modules can also write to **Output Variables** that can be used in later modules of the same _Execution Stage_
+
 # Execution Stages
+<img width="1024" alt="Stages" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/c3695932-4e12-4231-8b24-e591cd491506">
+
 Execution stages are basically groups of modules. Any output variables that are written to in a stage are available within the same stage. There are a few stages:
 #### Branch Spawn
 Spawn and initialize new _Branch Nodes_.
