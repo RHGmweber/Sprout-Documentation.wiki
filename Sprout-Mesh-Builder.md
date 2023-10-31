@@ -40,7 +40,8 @@ The actor responsible for managing created meshes. This actor's _Frame_ represen
 The actor responsible configuring the Textures to capture and for rendering the images.
 ### SproutMeshElement
 The Mesh actors themselves. These actors hold the created mesh data.
-By default, these are **_Linked_** when duplicated. **_Linked_**  meshes are updated when their linked mesh is changed. 
+
+By default, these are **_Linked_** when duplicated. **_Linked_**  meshes are updated when their source mesh is changed. 
 * Note: Currently, only _Linked_ MeshElements can be used to build clusters.
 ### SproutGroupActor
 Actors used to build clusters of MeshElements. They also allow for the creation of LODs for your cluster. 
