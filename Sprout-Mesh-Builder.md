@@ -7,12 +7,12 @@ This editor allows you to create leaf card meshes to use while building your Spr
 [<img width="638" alt="TestThumbnail_2" src="https://github.com/RHGmweber/Sprout-Documentation/assets/52838585/0507a96d-1c09-4a05-ad48-82a9df9a25ad">](https://www.youtube.com/watch?v=A4CUEIoA7iw)
 
 # Overview
-* Commands
-* Types
+* [Commands](https://github.com/RHGmweber/Sprout-Documentation/wiki/Sprout-Mesh-Builder#Commands)
+* [Types](https://github.com/RHGmweber/Sprout-Documentation/wiki/Sprout-Mesh-Builder#types)
 * Viewport
 * Toolbar
-* SceneOutliner
-* DetailsPanel
+* [Scene Outliner](https://github.com/RHGmweber/Sprout-Documentation/wiki/Sprout-Mesh-Builder#SceneOutliner)
+* [DetailsPanel](https://github.com/RHGmweber/Sprout-Documentation/wiki/Sprout-Mesh-Builder#DetailsPanel
 
 # Commands
 #### Mesh Editing
