@@ -1,6 +1,6 @@
 This editor allows you to create leaf card meshes to use while building your Sprouts by editing a SproutMeshBuilderAsset.
-
-* You can render out Leaf Textures or use existing Texture Atlases.
+* Create and Edit new Mesh Cards using the **MeshBuilder**.
+* Render out Textures or use existing Texture Atlases.
 * Use the SceneOutliner to create and organize meshes, groups of meshes and LODs.
 * This Editor has its own **MeshBuilder** EditMode. To easily edit Sprouts in the scene, use **ToggleEditMode** in the toolbar to switch to the **SproutEdit** Mode.
 
@@ -15,6 +15,7 @@ This editor allows you to create leaf card meshes to use while building your Spr
 * DetailsPanel
 
 # Commands
+#### Mesh Editing
 * **Isolate MeshBuilder** (_H_) - Hide all objects in the scene that are not Mesh Builders. Useful for clearing space while editing meshes.
 * **Show Widget** (_Ctrl+W_)    - Show/Hide the edit widget.
 * **Draw Through** (_Z_)        - Draw _Vertices _and _Edges _through meshes.
@@ -24,16 +25,29 @@ This editor allows you to create leaf card meshes to use while building your Spr
 * **Select All Elements** (_A_) - Select all Edges, Vertices, Sockets, and UVs for the edited Mesh.
 * **Select All Element of Type** (_Ctrl+A_) - Select all mesh elements of the same type as the current selection. (ie. If a _Socket_ is selected, all Sockets will be selected)
 * **Delete Selected** (_Del_)   -  Delete the current selection. This will delete actors or mesh elements.
+* **Cycle Tools** (_Number Keys (not Numpad)_)  - Cycle through the basic SproutMeshBuilder tools. (These can be seen in the _Editing_ section of the **Mode Toolbar**).
+* **Box Select** (_Ctrl+Alt+Drag_) - Box select mesh elements. Some tools (like the _AddSocket_ tool) may block this from working.
+* **Select Shortest Path** (_Alt+Click Edge_) - Select the edges on the shortest path between two edges. Hold _Shift_ to add to the current selection.
+### Scene Management
 * **New Mesh** (_Ctrl+N_)       - Create a new _SproutMeshElement_ on the selected _MeshBuilder_.
 * **Group** (_Ctrl+G_)          - Group the selected _SproutMeshElements_.
 * **Ungroup** (_Ctrl+Shift+G_)  - Ungroup the selected _SproutMeshElements_.
-* (_Number Keys (not Numpad)_)  - Cycle through the basic SproutMeshBuilder tools. (These can be seen in the _Editing_ section of the **Mode Toolbar**).
+
+# Types
+### SproutMeshBuilder
+The actor responsible for managing created meshes. This actor's _Frame_ represents the bounds for AutoUV calculations. The _BackingPlane_ displays the current material that will be applied to any child meshes. 
+### TextureCapture
+The actor responsible configuring the Textures to capture and for rendering the images.
+### SproutMeshElement
+The Mesh actors themselves. 
+### SproutMeshGroup
+Actors used to build clusters of MeshElements. They also allow for the creation of LODs for your cluster.
 # Viewport
-# Toolbar
 ### Tools
 Needs its own page
 
 # SceneOutliner
+Manage the actors in the scene. **MeshBuilder** actors have a button to add new 
 # DetailsPanel
 ### Mesh Builder 
 * Set a backing material on the MeshBuilder.
