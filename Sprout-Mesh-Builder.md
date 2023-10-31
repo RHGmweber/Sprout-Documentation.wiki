@@ -61,6 +61,7 @@ Some items have associated actions:
 * **SproutGroupActors** actors have a button to add new LODGroups.
 * _Linked_ MeshElements can be drag-dropped in the Outliner to change which cluster they belong to. Dragging a **MeshElement** into an empty space in the outliner (or onto the **World** item) will create a new _**GroupActor**_.
 # DetailsPanel
+The details panel is mainly used for editing the SproutTextureCapture Actor.
 ### Mesh Builder 
 * Set a backing material on the MeshBuilder.
 ### Texture Capture
