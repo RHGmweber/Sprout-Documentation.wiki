@@ -10,7 +10,7 @@ The Sprout Graph is where you will build up your asset using Sprout Nodes. These
 
 # Nodes
 Selected Nodes will appear in the SproutStack where their modules can be edited.
-MultiObject Editing is not supported in the SproutStack.
+* _Note:_ MultiObject Editing is not yet supported in the SproutStack.
 
 ## Stem Node
 Has no inputs, spawns stems and needs no parents.
