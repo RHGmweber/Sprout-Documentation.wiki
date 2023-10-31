@@ -37,18 +37,18 @@ In the Editor you can:
 * **Ungroup** (_Ctrl+Shift+G_)  - Ungroup the selected _SproutMeshElements_.
 
 # Types
-### SproutMeshBuilder
+#### SproutMeshBuilder
 The actor responsible for managing created meshes. This actor's _Frame_ represents the bounds for AutoUV calculations. The _BackingPlane_ displays the current material that will be applied to any child meshes. 
-### TextureCapture
-The actor responsible configuring the Textures to capture and for rendering the images.
-### SproutMeshElement
+#### TextureCapture
+The actor responsible for configuring the Textures to capture and for rendering the images.
+#### SproutMeshElement
 The Mesh actors themselves. These actors hold the created mesh data.
 
 By default, these are **_Linked_** when duplicated. **_Linked_**  meshes are updated when their source mesh is changed. 
 * Note: Currently, only _Linked_ MeshElements can be used to build clusters.
-### SproutGroupActor
-Actors used to build clusters of MeshElements. They also allow for the creation of LODs for your cluster. 
-### SproutLODGroup
+#### SproutGroupActor
+Actors used to build clusters of **SproutMeshElements**. They also allow for the creation of LODs for your cluster. 
+#### SproutLODGroup
 Works similar to a group.  All of the child _SproutMeshElements_ will be merged to create the LOD.
 # Viewport
 ### Tools
