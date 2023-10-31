@@ -39,15 +39,22 @@ The actor responsible for managing created meshes. This actor's _Frame_ represen
 ### TextureCapture
 The actor responsible configuring the Textures to capture and for rendering the images.
 ### SproutMeshElement
-The Mesh actors themselves. 
-### SproutMeshGroup
-Actors used to build clusters of MeshElements. They also allow for the creation of LODs for your cluster.
+The Mesh actors themselves. These actors hold the created mesh data.
+By default, these are **_Linked_** when duplicated. **_Linked_**  meshes are updated when their linked mesh is changed. 
+* Note: Currently, only _Linked_ MeshElements can be used to build clusters.
+### SproutGroupActor
+Actors used to build clusters of MeshElements. They also allow for the creation of LODs for your cluster. 
+### SproutLODGroup
+Works similar to a group.  All of the child _SproutMeshElements_ will be merged to create the LOD.
 # Viewport
 ### Tools
 Needs its own page
 
 # SceneOutliner
-Manage the actors in the scene. **MeshBuilder** actors have a button to add new 
+Manage the actors in the scene. 
+Some items have associated actions:
+* **MeshBuilder** actors have a button to add new MeshElements.
+* **SproutGroupActors** actors have a button to add new MeshElements.
 # DetailsPanel
 ### Mesh Builder 
 * Set a backing material on the MeshBuilder.
