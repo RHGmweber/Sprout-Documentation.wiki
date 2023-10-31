@@ -5,7 +5,9 @@
 # Overview
 This is how you make Sprouts cool. Link simulation data between modules for interesting new effects!
 # Modules
-Modules call an Execute function that can read/write to the simulated Sprout Elements. (_see_ [BasicSproutTypes](https://github.com/RHGmweber/Sprout-Documentation/wiki/FSproutTypes)). Modules can also write to **Output Variables** that can be used elsewhere in the stack
+Modules call an Execute function that can read/write to the simulated Sprout Elements. (_see_ [BasicSproutTypes](https://github.com/RHGmweber/Sprout-Documentation/wiki/FSproutTypes)). 
+
+Modules can also write to **Output Variables** that can be used in later modules of the same _Execution Stage_
 # Execution Stages
 Execution stages are basically groups of modules. Any output variables that are written to in a stage are available within the same stage. There are a few stages. These are detailed elsewhere.
 # Parameter Palette
