@@ -11,7 +11,7 @@ Holds SproutStack info (modules and inputs) as well as generated data (FBranchNo
 
 There are a few types which you can read about here: [SproutNodes](https://github.com/RHGmweber/Sprout-Documentation/wiki/Sprout-Graph#nodes).
 ## USproutSplineComponent
-Used to represent and edit an FBranchNode.
+Used to represent and edit an FBranchNode. This component is the target for the Hand Editing tools.
 
 # Interfaces
 ## ISproutScriptInputOwner
