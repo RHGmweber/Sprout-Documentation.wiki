@@ -22,6 +22,8 @@ Simulate active _Turtles_. The **_BranchGrower_** will Calculate the **Forces** 
 All of the forces that will affect a branch's simulation. The modules here contribute to the Force Sum on a simulated Turtle. This is calculated by the _BranchGrower_ module. The **Forces** collection is not _exactly_ an execution stage. It is separated for convenience. 
 #### Events
 Process any events that have been sent during the **_Branch Update_** Stage.
+#### Leaf Spawn
+Spawn _Leaf Nodes_ from created _Branches_.
 #### Mesh Spawn
 Spawn _MeshNodes_ for each _BranchNode_ in the Sprout. This is performed after Simulation has finished.
 * Note: There are a few exceptions to this, such as with the SpawnFromTrunk BranchSpawner (see [MeshDependency]).
@@ -29,5 +31,7 @@ Spawn _MeshNodes_ for each _BranchNode_ in the Sprout. This is performed after S
 Generates a mesh for each MeshNode spawned during **_Mesh Spawn_**.
 #### Mesh Update
 Modules that edit the Mesh spawned during **_Mesh Generation_**.
+#### Leaf Mesh Spawn and Edit
+This works similarly to standard Mesh Spawning with the exception that we do not use _MeshNodes_.
 # Parameter Palette
 The parameters listed here are a standard set of variables that can be used and set by dragging and dropping them into the stack. You can add custom variables by clicking the pluses. You can access parent parameters by alt dragging. The categories are :
