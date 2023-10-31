@@ -1,4 +1,7 @@
-This editor allows you to create leaf card meshes to use while building your Sprouts by editing a SproutMeshBuilderAsset.
+This editor allows you to create leaf card meshes to use while building your Sprouts by editing a **SproutMeshBuilderAsset**.
+MeshBuilderAssets store important information about the editor scene AND they can be used as a MeshSource when building Sprouts.
+
+In the Editor you can:
 * Create and Edit new Mesh Cards using the **MeshBuilder**.
 * Render out Textures or use existing Texture Atlases.
 * Use the SceneOutliner to create and organize meshes, groups of meshes and LODs.
