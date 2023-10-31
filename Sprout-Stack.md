@@ -36,6 +36,6 @@ This works similarly to standard Mesh Spawning with the exception that we do not
 # Parameter Palette
 The parameters/attributes listed here allow you to Read and Write to the data on Sprout Elements by **drag-dropping** them into the stack. 
 * You can add custom variables by clicking the plus button next to a category.
-* **_Note_**: You can access parent parameters by alt dragging. 
+* **_Note_**: You can access parent parameters by holding _Alt_ and then _dragging_. _(This will be changed in future versions.)_ 
 
 The categories are :
